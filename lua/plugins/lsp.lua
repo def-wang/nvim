@@ -43,6 +43,7 @@ return {
         ["typescript"] = { "dprint", "prettier" },
         ["typescriptreact"] = { "dprint" },
       },
+      format_on_save = nil,
       formatters = {
         dprint = {
           condition = function(_, ctx)
